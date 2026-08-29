@@ -53,3 +53,14 @@ dkms.conf
 
 # debug information files
 *.dwo
+/.vs/MineSweeper.slnx
+/MineSweeper.slnx
+/MineSweeper.vcxproj
+/MineSweeper.vcxproj.filters
+/MineSweeper.vcxproj.user
+/MineSweeper/x64/Debug/MineSweeper.tlog
+/MineSweeper/x64/Debug/game.h.obj.dt.d.json
+/MineSweeper/x64/Debug/MineSweeper.Build.CppClean.log
+/MineSweeper/x64/Debug/MineSweeper.exe.recipe
+/MineSweeper/x64/Debug/MineSweeper.log
+/MineSweeper/x64/Debug/MineSweeper.vcxproj.FileListAbsolute.txt
